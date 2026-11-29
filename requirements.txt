@@ -1,0 +1,15 @@
+ipython
+jupyter
+matplotlib
+notebook
+numpy
+pandas
+pylint
+scipy
+seaborn
+torch
+torchvision
+ultralytics
+streamlit
+dill
+
